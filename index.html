@@ -13,7 +13,7 @@ p, li { line-height: 1.6; }
 </head>
 <body>
 <h1>🌅 Phosqora — Politique de Confidentialité</h1>
-<p><em>Dernière mise à jour : octobre 2026</em></p>
+<p><em>Dernière mise à jour : 22 décembre 2026</em></p>
 
 <h2>Qui sommes-nous</h2>
 <p>Phosqora est éditée par Studio Confluio. Pour toute question relative à vos données personnelles : <a href="mailto:confluio.app@gmail.com">confluio.app@gmail.com</a></p>
@@ -22,16 +22,19 @@ p, li { line-height: 1.6; }
 <p>Phosqora ne crée aucun compte, ne contient aucun outil de mesure d'audience ou de publicité et ne vend aucune donnée. Vos préférences restent sur votre appareil. Pour fonctionner, l'application contacte toutefois quelques services externes, détaillés ci-dessous : cela suppose que certaines informations quittent votre appareil.</p>
 
 <h2>Localisation</h2>
-<p>Phosqora utilise votre position, y compris en arrière-plan si vous l'autorisez, pour afficher la météo de votre ville et maintenir les widgets à jour. Votre position n'est pas conservée sur nos serveurs, car nous n'en avons pas. Pour obtenir la météo, la qualité de l'air et les alertes, les coordonnées approximatives de votre position, ou votre département pour les vigilances Météo-France, sont envoyés aux services suivants : Open-Meteo (prévisions et qualité de l'air), Opendatasoft (vigilances Météo-France), Overpass API / OpenStreetMap, ainsi que les services de cartographie et de géocodage d'Apple pour déterminer le nom de la ville et les temps de trajet. Chacun de ces services est soumis à sa propre politique de confidentialité.</p>
+<p>Phosqora utilise votre position uniquement lorsque l'application est ouverte, pour afficher la météo de votre ville et maintenir les widgets à jour. Phosqora ne suit jamais votre position en arrière-plan : les alertes météo envoyées app fermée utilisent la dernière position connue, conservée sur votre appareil. Votre position n'est conservée sur aucun serveur de Studio Confluio. Pour obtenir la météo, la qualité de l'air et les alertes, les coordonnées approximatives de votre position, ou votre département pour les vigilances Météo-France, sont envoyés aux services suivants : Open-Meteo (prévisions et qualité de l'air), Opendatasoft (vigilances Météo-France), Overpass API / OpenStreetMap, ainsi que les services de cartographie et de géocodage d'Apple pour déterminer le nom de la ville et les temps de trajet. Chacun de ces services est soumis à sa propre politique de confidentialité.</p>
 
 <h2>Calendrier</h2>
 <p>Vos événements sont lus sur votre appareil pour afficher votre agenda. Ils ne sont pas transmis à l'extérieur, sauf lorsque vous demandez explicitement à l'assistant conversationnel de les consulter ou de proposer un événement : dans ce cas, le contexte nécessaire à votre demande est transmis au service d'intelligence artificielle décrit ci-dessous. Aucune écriture dans votre calendrier n'a lieu sans votre confirmation explicite.</p>
 
 <h2>Intelligence artificielle</h2>
-<p>Les fonctions Premium de Phosqora (phrases contextuelles, suggestions de tenue, explications scientifiques, assistant conversationnel) utilisent l'API Claude d'Anthropic. Les informations transmises à ce service sont limitées à ce qui est utile à chaque demande : contexte météo, heure, saison, votre prénom si vous l'avez renseigné, et, pour l'assistant conversationnel, le contenu de votre message et les informations d'agenda qu'il concerne. Ces informations sont traitées par Anthropic selon sa propre politique de confidentialité. Sans abonnement Premium, ces échanges n'ont pas lieu.</p>
+<p>Les fonctions Premium de Phosqora (phrases contextuelles, suggestions de tenue, explications scientifiques, assistant conversationnel) utilisent l'API Claude d'Anthropic. Les informations transmises à ce service sont limitées à ce qui est utile à chaque demande : contexte météo, heure, saison, votre prénom si vous l'avez renseigné, et, pour l'assistant conversationnel, le contenu de votre message et les informations d'agenda qu'il concerne. Ces demandes ne partent qu'avec votre accord explicite, donné dans l'application. Elles transitent par un serveur relais de Studio Confluio, hébergé chez Vercel, qui vérifie votre abonnement auprès d'Apple puis transmet la demande à Anthropic : ce relais ne conserve ni le contenu de vos demandes ni les réponses. Ces informations sont traitées par Anthropic selon sa propre politique de confidentialité. Sans abonnement Premium, ces échanges n'ont pas lieu.</p>
 
-<h2>Santé (optionnel)</h2>
-<p>Si vous activez l'option Santé, Phosqora lit certaines données (comme votre heure de réveil) pour adapter le ton de vos phrases du matin. Phosqora n'écrit jamais de donnée dans l'application Santé.</p>
+<h2>Contacts (optionnel)</h2>
+<p>Si vous l'autorisez, Phosqora consulte vos contacts uniquement pour afficher la photo des participants à vos événements. Cette consultation a lieu sur votre appareil : aucun contact n'est copié, conservé ni envoyé à un serveur.</p>
+
+<h2>Rythme du matin</h2>
+<p>Phosqora n'utilise pas l'application Santé. Pour adapter le ton de la phrase du matin, l'application note sur votre appareil l'heure à laquelle vous l'ouvrez le matin (sept derniers jours). Seule une indication générale (« lève-tôt » ou « lève-tard ») peut être transmise au service d'intelligence artificielle décrit ci-dessus, si vous utilisez Premium et y avez consenti.</p>
 
 <h2>Achats et abonnements</h2>
 <p>Les abonnements et l'achat à vie sont gérés par Apple (App Store). Phosqora ne reçoit ni ne conserve aucune donnée de paiement (carte bancaire, identité de facturation). L'application vérifie uniquement auprès d'Apple si un achat Premium est actif sur votre identifiant Apple. Vous pouvez gérer ou résilier un abonnement à tout moment dans les réglages de votre compte Apple.</p>
